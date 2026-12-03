@@ -1,0 +1,21 @@
+# Gradle / Android
+.gradle/
+build/
+.cxx/
+.externalNativeBuild/
+local.properties
+captures/
+*.iml
+.idea/
+
+# Signing material: never commit
+*.keystore
+*.jks
+
+# Build outputs
+*.apk
+*.aab
+
+# OS
+.DS_Store
+Thumbs.db

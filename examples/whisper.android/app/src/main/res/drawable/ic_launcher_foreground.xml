@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- microphone capsule -->
+    <path
+        android:fillColor="#FF5EEAD4"
+        android:pathData="M54,30a8,8 0 0,1 8,8v12a8,8 0 0,1 -16,0v-12a8,8 0 0,1 8,-8z" />
+    <!-- stand, stem and base -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M41,50a13,13 0 0,0 26,0"
+        android:strokeColor="#FF5EEAD4"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.4" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,63v8M46,71.5h16"
+        android:strokeColor="#FF5EEAD4"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.4" />
+    <!-- equaliser bars -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M28,50v8M35,44v20M73,44v20M80,50v8"
+        android:strokeColor="#FF8AB4FF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.4" />
+</vector>

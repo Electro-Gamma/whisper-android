@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Whisper Live</string>
+    <string name="accessibility_label">Whisper Live text insertion</string>
+    <string name="accessibility_description">Types the words you dictate with the floating microphone into the text field you are using, in any app. It does not change your keyboard and does not store or send what is on screen.</string>
+</resources>
